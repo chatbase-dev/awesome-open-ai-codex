@@ -39,6 +39,7 @@ A curated list of pages for anyone searching for open ai codex (written OpenAI C
 - [API reference](https://developers.openai.com/api/reference/overview) - endpoints and parameters.
 - [Starter apps](https://developers.openai.com/resources/code) - sample apps built with the API.
 - [OpenAI for developers](https://openai.com/api/) - the developer entry point on openai.com.
+- [Super Agent](https://super-agent.team/) - runs Codex and Claude Code on your own Mac and Windows computers, so you can hand off coding tasks from web, WeChat or Telegram; free plan available.
 
 ## Alternatives
 
